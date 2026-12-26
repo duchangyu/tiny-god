@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;overflow:hidden;color:#313447;font:600 14px system-ui;user-select:none;background:#ffc298}
+canvas,#shade{position:fixed;inset:0;width:100%;height:100%;touch-action:none}#sky{z-index:-1}#shade{pointer-events:none;background:radial-gradient(ellipse,transparent 58%,#71254024)}
+header,nav,section,#quest,footer,#bubble,#toast{position:fixed}header{top:26px;left:36px;text-align:center;color:#423145;text-shadow:0 2px #fff5}
+h1{font:bold 58px/.98 Georgia,serif;letter-spacing:-3px;margin:0 0 9px}header div{font-size:14px;letter-spacing:5px}
+button,#dock,#size,#status,#bubble,#toast,dialog{background:#fffaecf7;color:#42364a;border:1px solid #fff9;border-radius:22px;box-shadow:0 4px 0 #74433121,0 8px 26px #63374120}
+button{font:inherit;cursor:pointer;transition:.15s;display:flex;align-items:center;justify-content:center;gap:8px}button:hover{transform:translateY(-3px);background:#fff}button:active{transform:translateY(1px)}
+svg{width:21px;height:21px;vertical-align:middle}
+nav{top:28px;right:32px;display:flex;gap:10px}nav button,#close{height:44px;min-width:44px;font-size:19px;border-radius:50px}#share{padding:0 19px;font-size:14px}
+#status,footer,#toast{left:50%;transform:translateX(-50%);white-space:nowrap}#status{top:28px;display:flex;align-items:center;padding:11px 20px;gap:17px;border-radius:30px}
+#season{border-right:1px solid #bcae9c;padding-right:17px}#stats{display:flex;gap:16px}#stats span,#season{display:flex;gap:6px;align-items:center}
+#quest{top:148px;left:34px;padding:12px 16px;gap:12px;text-align:left;border-radius:17px;font-size:13px}#quest small{display:block;color:#a86a39;letter-spacing:1.6px;font-size:10px;margin-bottom:3px}
+#quest svg{width:26px;height:30px}footer{bottom:24px;text-align:center}#dock{padding:7px;display:flex;gap:5px;border-radius:28px}
+#dock button{border:0;box-shadow:none;background:none;flex-direction:column;gap:1px;width:86px;padding:6px 0;border-radius:21px;font-weight:700}
+#dock button:hover{background:#f4e3cb}#dock .active{background:#ffe0a2;box-shadow:inset 0 0 0 2px #edac59}
+#dock svg{width:39px;height:39px;margin-bottom:2px;filter:drop-shadow(0 2px 0 #502a321c)}#dock small{font-size:11px;opacity:.72;font-weight:500}
+#hint,#size{margin:0 auto 13px;width:max-content;font-size:12px;padding:7px 15px;border-radius:24px}#hint{background:#403046a6;color:#fff}
+input{accent-color:#d97d37;vertical-align:middle;margin:0 12px}
+#bubble{pointer-events:none;padding:7px 12px;font-size:21px;transform:translate(-50%,-100%)}#bubble:empty,#toast:empty{display:none}#toast{top:110px;padding:12px 18px}
+dialog{max-width:min(410px,94vw);padding:26px;line-height:1.65}dialog::backdrop{background:#362c4959;backdrop-filter:blur(6px)}h2{font: bold 28px Georgia;margin:0 0 16px}#close{float:right;min-width:32px;height:32px}article img{display:block;max-width:100%;max-height:61vh;margin:auto;user-select:auto}a{color:#915832}article p{border-bottom:1px solid #eedbcc;padding-bottom:8px}em{position:fixed;pointer-events:none;width:9px;height:15px;border-radius:90% 0}
+body.night header{color:#fff3dc;text-shadow:none}
+@media(max-width:900px){header{left:16px;top:17px}h1{font-size:37px;letter-spacing:-2px}header div{font-size:10px;letter-spacing:2px}nav{top:16px;right:14px;gap:5px}nav button{min-width:36px;height:36px}#share{padding:0 10px}#status{top:87px;font-size:12px;padding:8px 12px;gap:10px}#stats{gap:9px}#quest{top:137px;left:15px;padding:7px 10px;font-size:11px}#dock button{width:min(17vw,80px)}footer{bottom:13px}#hint{font-size:10px}#toast{top:197px}}
+@media(max-height:600px){#quest,#status,#hint{display:none}#dock svg{width:26px;height:26px}#dock button{padding:2px}#dock small{display:none}footer{bottom:5px}}
+dialog.full{width:100vw;height:100dvh;max-width:none;max-height:none;background:#221d2b;padding:0;border:none;border-radius:0;color:white}dialog.full img{width:100%;height:90dvh;max-height:none;object-fit:contain}dialog.full h2,dialog.full a{display:none}dialog.full #close{position:absolute;right:12px;top:12px}article img{cursor:zoom-in;-webkit-touch-callout:default}
+
